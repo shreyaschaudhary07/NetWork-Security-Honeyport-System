@@ -1,0 +1,81 @@
+
+    <html>
+    <head>
+        <title>AI Honeypot Threat Intelligence Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; color: #333; }
+            h1, h2, h3 { color: #2c3e50; }
+            .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+            th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+            th { background-color: #34495e; color: white; }
+            .anomaly { color: #e74c3c; font-weight: bold; }
+            .img-container { text-align: center; margin-top: 30px; }
+            img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+            .info-box { background-color: #e8f4f8; border-left: 4px solid #3498db; padding: 15px; margin-top: 30px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🛡️ AI Honeypot Threat Intelligence Report (20260416_153230)</h1>
+            
+        <div style="background-color: #f8f9fa; border-left: 5px solid #3498db; color: #333; padding: 20px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h2 style="margin-top: 0; color: #2c3e50; border-bottom: 1px solid #ddd; padding-bottom: 10px;">📊 Attack Summary</h2>
+            <table style="width: 100%; border: none; margin-top: 15px; color: #333;">
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>Total Sessions Processed:</strong></td>
+                    <td style="border: none; padding: 5px;">108</td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>Brute Force Attackers:</strong></td>
+                    <td style="border: none; padding: 5px;">1</td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>ML Isolated Anomalies:</strong></td>
+                    <td style="border: none; padding: 5px;">6</td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>Potential Stealth Incidents:</strong></td>
+                    <td style="border: none; padding: 5px;">15</td>
+                </tr>
+            </table>
+        </div>
+    
+            <p><strong>Total Sessions Analyzed:</strong> 108</p>
+            
+            <h2>🚨 Top Brute Force IPs</h2>
+            <p>The following IPs exceeded the traditional login attempt threshold:</p>
+            <pre>src_ip
+146.160.108.147    83</pre>
+
+            <h2>🧠 Machine Learning Anomalies (Isolation Forest)</h2>
+            <p>The ML model detected the following statistically anomalous sessions:</p>
+            <table>
+                <tr><th>Session ID</th><th>Source IP</th><th>Login Attempts</th><th>Commands Run</th><th>Duration (s)</th></tr>
+                <tr><td>949cef9452fb</td><td class='anomaly'>196.238.58.23</td><td>1</td><td>3</td><td>4.3</td></tr><tr><td>db8a40735a36</td><td class='anomaly'>120.234.119.102</td><td>1</td><td>0</td><td>4.7</td></tr><tr><td>00a2efa5bebd</td><td class='anomaly'>203.2.131.161</td><td>1</td><td>3</td><td>6.2</td></tr><tr><td>32e70b972989</td><td class='anomaly'>243.106.242.17</td><td>1</td><td>3</td><td>6.2</td></tr><tr><td>254c348f7790</td><td class='anomaly'>150.192.108.179</td><td>1</td><td>2</td><td>3.9</td></tr><tr><td>df695f6e1e91</td><td class='anomaly'>124.184.71.104</td><td>1</td><td>2</td><td>5.3</td></tr>
+            </table>
+
+            <h2>🌍 Geolocation Mapping</h2>
+            <table>
+                <tr><th>IP Address</th><th>City</th><th>Country</th><th>Coordinates</th></tr>
+                <tr><td>196.238.58.23</td><td>Tunis</td><td>Tunisia</td><td>(36.8178, 10.1656)</td></tr><tr><td>185.108.3.40</td><td>Moscow</td><td>Russia</td><td>(55.6525, 37.6179)</td></tr><tr><td>120.234.119.102</td><td>Guangzhou</td><td>China</td><td>(23.1317, 113.266)</td></tr><tr><td>113.82.129.237</td><td>Guangzhou</td><td>China</td><td>(23.1317, 113.266)</td></tr><tr><td>54.131.232.198</td><td>Seattle</td><td>United States</td><td>(47.4815, -122.246)</td></tr><tr><td>170.155.107.51</td><td>La Plata</td><td>Argentina</td><td>(-34.9309, -57.9417)</td></tr><tr><td>229.225.248.188</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>203.2.131.161</td><td>Singapore</td><td>Singapore</td><td>(1.30453, 103.86)</td></tr><tr><td>116.167.219.124</td><td>Jinrongjie</td><td>China</td><td>(39.9072, 116.357)</td></tr><tr><td>52.172.38.235</td><td>Chennai</td><td>India</td><td>(13.081185, 80.27178)</td></tr><tr><td>83.249.78.239</td><td>Stockholm</td><td>Sweden</td><td>(59.3098, 17.9796)</td></tr><tr><td>243.106.242.17</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>111.57.206.24</td><td>Guangzhou</td><td>China</td><td>(23.1317, 113.266)</td></tr><tr><td>103.225.52.84</td><td>Sydney</td><td>Australia</td><td>(-33.8672, 151.1997)</td></tr><tr><td>150.192.108.179</td><td>Sierra Vista</td><td>United States</td><td>(31.5552, -110.35)</td></tr><tr><td>124.184.71.104</td><td>Adelaide</td><td>Australia</td><td>(-34.8332, 138.6809)</td></tr><tr><td>193.230.93.162</td><td>Bucharest</td><td>Romania</td><td>(44.4628, 26.0738)</td></tr><tr><td>146.160.108.147</td><td>Singapore</td><td>Singapore</td><td>(1.35208, 103.82)</td></tr>
+            </table>
+            
+            <h2>📊 Threat Visualizations</h2>
+            <div class="img-container">
+                <img src="attack_report_20260416_153230.png" alt="Attack Report Graphs">
+            </div>
+            
+            <div class="info-box">
+                <h3>💡 Deep Dive AI Insights</h3>
+                <ul>
+                    <li>⚠️ <strong>Brute Force Warning:</strong> IP 146.160.108.147 aggressively attacked the server with 83 failed login attempts.</li><li>🚨 <strong>Anomaly Detected:</strong> Session 949cef9452fb from IP 196.238.58.23 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session db8a40735a36 from IP 120.234.119.102 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session 00a2efa5bebd from IP 203.2.131.161 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session 32e70b972989 from IP 243.106.242.17 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session 254c348f7790 from IP 150.192.108.179 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session df695f6e1e91 from IP 124.184.71.104 was flagged due to unusual behavioral patterns.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session 1d2d2ae9c671 (IP 185.108.3.40) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session 4011c5f8f92f (IP 185.108.3.40) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session b8d2adc710e8 (IP 113.82.129.237) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>... and 12 more similar localized stealth-like sessions detected.</li>
+                </ul>
+                <hr style="border: 0; border-top: 1px solid #b2dfee; margin: 20px 0;">
+                <h4>How the Machine Learning Works</h4>
+                <p>This project uses an <strong>Isolation Forest</strong> algorithm. Rather than relying on hardcoded rules (which bots can easily bypass), it maps out all incoming session behaviors (login attempts, commands run, duration) and learns what "normal noise" looks like. It then isolates the sessions that are acting highly abnormal or statistically rare, successfully preventing zero-day attacks and "low-and-slow" tailored botnets!</p>
+            </div>
+        </div>
+    </body>
+    </html>
+    

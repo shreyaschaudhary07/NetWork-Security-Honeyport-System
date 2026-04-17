@@ -1,0 +1,60 @@
+
+    <html>
+    <head>
+        <title>AI Honeypot Threat Intelligence Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; color: #333; }
+            h1, h2, h3 { color: #2c3e50; }
+            .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+            th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+            th { background-color: #34495e; color: white; }
+            .anomaly { color: #e74c3c; font-weight: bold; }
+            .img-container { text-align: center; margin-top: 30px; }
+            img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+            .info-box { background-color: #e8f4f8; border-left: 4px solid #3498db; padding: 15px; margin-top: 30px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🛡️ AI Honeypot Threat Intelligence Report (20260413_005340)</h1>
+            <p><strong>Total Sessions Analyzed:</strong> 33</p>
+            
+            <h2>🚨 Top Brute Force IPs</h2>
+            <p>The following IPs exceeded the traditional login attempt threshold:</p>
+            <pre>src_ip
+177.151.135.35    39
+180.89.143.112    49
+23.234.132.166    51</pre>
+
+            <h2>🧠 Machine Learning Anomalies (Isolation Forest)</h2>
+            <p>The ML model detected the following statistically anomalous sessions:</p>
+            <table>
+                <tr><th>Session ID</th><th>Source IP</th><th>Login Attempts</th><th>Commands Run</th><th>Duration (s)</th></tr>
+                <tr><td>s28</td><td class='anomaly'>23.234.132.166</td><td>51</td><td>0</td><td>47.95495744716456</td></tr><tr><td>s29</td><td class='anomaly'>161.167.24.244</td><td>1</td><td>66</td><td>2834.8107509314013</td></tr>
+            </table>
+
+            <h2>🌍 Geolocation Mapping</h2>
+            <table>
+                <tr><th>IP Address</th><th>City</th><th>Country</th><th>Coordinates</th></tr>
+                <tr><td>156.6.1.116</td><td>Montgomery</td><td>United States</td><td>(32.4033, -86.2383)</td></tr><tr><td>173.29.35.226</td><td>Des Moines</td><td>United States</td><td>(41.6381, -93.6203)</td></tr><tr><td>123.82.249.212</td><td>Jinrongjie</td><td>China</td><td>(39.9137, 116.362)</td></tr><tr><td>219.123.137.39</td><td>Ōi</td><td>Japan</td><td>(35.5982, 139.742)</td></tr><tr><td>155.61.134.183</td><td>Ashburn</td><td>United States</td><td>(39.0519, -77.4523)</td></tr><tr><td>207.74.57.214</td><td>Hart</td><td>United States</td><td>(43.6983, -86.364)</td></tr><tr><td>180.75.126.41</td><td>Kuala Lumpur</td><td>Malaysia</td><td>(3.1418, 101.6727)</td></tr><tr><td>225.71.40.64</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>83.76.241.115</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>246.143.107.95</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>90.145.125.157</td><td>Amsterdam</td><td>The Netherlands</td><td>(52.3676, 4.90414)</td></tr><tr><td>247.67.244.138</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>21.200.88.169</td><td>Whitehall</td><td>United States</td><td>(39.9747, -82.8947)</td></tr><tr><td>56.137.79.2</td><td>San Jose</td><td>United States</td><td>(37.3394, -121.895)</td></tr><tr><td>78.108.156.181</td><td>Prague</td><td>Czechia</td><td>(50.0342, 14.4905)</td></tr><tr><td>218.125.151.14</td><td>Minato</td><td>Japan</td><td>(35.6552, 139.761)</td></tr><tr><td>226.57.207.31</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>96.247.52.124</td><td>Ashburn</td><td>United States</td><td>(39.0113, -77.4713)</td></tr><tr><td>173.188.42.94</td><td>Crossett</td><td>United States</td><td>(33.1282, -91.9612)</td></tr><tr><td>35.19.199.225</td><td>Kuala Lumpur</td><td>Malaysia</td><td>(3.139, 101.687)</td></tr><tr><td>130.182.5.137</td><td>Los Angeles</td><td>United States</td><td>(34.0767, -118.1802)</td></tr><tr><td>176.134.39.94</td><td>Paris</td><td>France</td><td>(48.8558, 2.3494)</td></tr><tr><td>136.242.10.58</td><td>Washington</td><td>United States</td><td>(38.9371, -76.9928)</td></tr><tr><td>23.238.90.44</td><td>Seattle</td><td>United States</td><td>(47.4941, -122.294)</td></tr><tr><td>135.157.210.204</td><td>Atlanta</td><td>United States</td><td>(33.8503, -84.347)</td></tr><tr><td>177.151.135.35</td><td>São Paulo</td><td>Brazil</td><td>(-23.5558, -46.6396)</td></tr><tr><td>180.89.143.112</td><td>Guangzhou</td><td>China</td><td>(23.1291, 113.264)</td></tr><tr><td>23.234.132.166</td><td>San Jose</td><td>United States</td><td>(37.3342, -121.892)</td></tr><tr><td>161.167.24.244</td><td>Bentonville</td><td>United States</td><td>(36.3653, -94.2176)</td></tr><tr><td>57.244.218.64</td><td>Paris</td><td>France</td><td>(48.8566, 2.35222)</td></tr><tr><td>203.98.3.52</td><td>Auckland</td><td>New Zealand</td><td>(-36.7846, 174.753)</td></tr><tr><td>47.201.197.29</td><td>Clearwater</td><td>United States</td><td>(27.9785, -82.7827)</td></tr><tr><td>127.232.72.124</td><td>N/A</td><td>Private/Local</td><td>(0.0, 0.0)</td></tr>
+            </table>
+            
+            <h2>📊 Threat Visualizations</h2>
+            <div class="img-container">
+                <img src="attack_report_20260413_005340.png" alt="Attack Report Graphs">
+            </div>
+            
+            <div class="info-box">
+                <h3>💡 Deep Dive AI Insights</h3>
+                <ul>
+                    <li>⚠️ <strong>Brute Force Warning:</strong> IP 177.151.135.35 aggressively attacked the server with 39 failed login attempts.</li><li>🚨 <strong>Anomaly Detected:</strong> Session s28 from IP 23.234.132.166 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session s29 from IP 161.167.24.244 was flagged due to long duration (2834.8s) and excessive commands (66).</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s1 (IP 156.6.1.116) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s2 (IP 173.29.35.226) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s5 (IP 155.61.134.183) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s6 (IP 207.74.57.214) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s7 (IP 180.75.126.41) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s8 (IP 225.71.40.64) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s9 (IP 83.76.241.115) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s10 (IP 246.143.107.95) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s11 (IP 90.145.125.157) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s12 (IP 247.67.244.138) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s14 (IP 56.137.79.2) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s15 (IP 78.108.156.181) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s16 (IP 218.125.151.14) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s17 (IP 226.57.207.31) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s18 (IP 96.247.52.124) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s19 (IP 173.188.42.94) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s20 (IP 35.19.199.225) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s22 (IP 176.134.39.94) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s23 (IP 136.242.10.58) ran very few commands (3) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s24 (IP 23.238.90.44) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s25 (IP 135.157.210.204) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s32 (IP 47.201.197.29) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s33 (IP 127.232.72.124) ran very few commands (1) and evaded ML detection. This matches stealth drop-and-execute profiles.</li>
+                </ul>
+                <hr style="border: 0; border-top: 1px solid #b2dfee; margin: 20px 0;">
+                <h4>How the Machine Learning Works</h4>
+                <p>This project uses an <strong>Isolation Forest</strong> algorithm. Rather than relying on hardcoded rules (which bots can easily bypass), it maps out all incoming session behaviors (login attempts, commands run, duration) and learns what "normal noise" looks like. It then isolates the sessions that are acting highly abnormal or statistically rare, successfully preventing zero-day attacks and "low-and-slow" tailored botnets!</p>
+            </div>
+        </div>
+    </body>
+    </html>
+    

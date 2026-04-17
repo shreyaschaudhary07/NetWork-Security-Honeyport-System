@@ -1,0 +1,53 @@
+
+    <html>
+    <head>
+        <title>AI Honeypot Threat Intelligence Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; color: #333; }
+            h1, h2, h3 { color: #2c3e50; }
+            .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+            th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+            th { background-color: #34495e; color: white; }
+            .anomaly { color: #e74c3c; font-weight: bold; }
+            .img-container { text-align: center; margin-top: 30px; }
+            img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+            .info-box { background-color: #e8f4f8; border-left: 4px solid #3498db; padding: 15px; margin-top: 30px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🛡️ AI Honeypot Threat Intelligence Report (20260410_103844)</h1>
+            <p><strong>Total Sessions Analyzed:</strong> 4</p>
+            
+            <h2>🚨 Top Brute Force IPs</h2>
+            <p>The following IPs exceeded the traditional login attempt threshold:</p>
+            <pre>src_ip
+81.48.161.108    40</pre>
+
+            <h2>🧠 Machine Learning Anomalies (Isolation Forest)</h2>
+            <p>The ML model detected the following statistically anomalous sessions:</p>
+            <table>
+                <tr><th>Session ID</th><th>Source IP</th><th>Login Attempts</th><th>Commands Run</th><th>Duration (s)</th></tr>
+                <tr><td>s2</td><td class='anomaly'>81.48.161.108</td><td>40</td><td>0</td><td>29.651855426198452</td></tr>
+            </table>
+
+            <h2>🌍 Geolocation Mapping</h2>
+            <table>
+                <tr><th>IP Address</th><th>City</th><th>Country</th><th>Coordinates</th></tr>
+                <tr><td>22.18.159.38</td><td>Columbus</td><td>United States</td><td>(39.9819, -82.9048)</td></tr><tr><td>81.48.161.108</td><td>Monteille</td><td>France</td><td>(49.1107, 0.0418)</td></tr><tr><td>30.121.126.38</td><td>Columbus</td><td>United States</td><td>(39.9819, -82.9048)</td></tr><tr><td>62.30.32.28</td><td>Preston</td><td>United Kingdom</td><td>(53.7632, -2.70309)</td></tr>
+            </table>
+            
+            <h2>📊 Threat Visualizations</h2>
+            <div class="img-container">
+                <img src="attack_report_20260410_103844.png" alt="Attack Report Graphs">
+            </div>
+            
+            <div class="info-box">
+                <h3>💡 How the Machine Learning Works</h3>
+                <p>This project uses an <strong>Isolation Forest</strong> algorithm. Rather than relying on hardcoded rules (which bots can easily bypass), it maps out all incoming session behaviors (login attempts, commands run, duration) and learns what "normal noise" looks like. It then isolates the sessions that are acting highly abnormal or statistically rare, successfully preventing zero-day attacks and "low-and-slow" tailored botnets!</p>
+            </div>
+        </div>
+    </body>
+    </html>
+    

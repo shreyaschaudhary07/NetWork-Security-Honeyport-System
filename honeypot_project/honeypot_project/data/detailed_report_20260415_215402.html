@@ -1,0 +1,84 @@
+
+    <html>
+    <head>
+        <title>AI Honeypot Threat Intelligence Report</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; background-color: #f4f4f9; color: #333; }
+            h1, h2, h3 { color: #2c3e50; }
+            .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+            table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+            th, td { padding: 12px; border-bottom: 1px solid #ddd; text-align: left; }
+            th { background-color: #34495e; color: white; }
+            .anomaly { color: #e74c3c; font-weight: bold; }
+            .img-container { text-align: center; margin-top: 30px; }
+            img { max-width: 100%; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+            .info-box { background-color: #e8f4f8; border-left: 4px solid #3498db; padding: 15px; margin-top: 30px; }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <h1>🛡️ AI Honeypot Threat Intelligence Report (20260415_215402)</h1>
+            
+        <div style="background-color: #f8f9fa; border-left: 5px solid #3498db; color: #333; padding: 20px; border-radius: 8px; margin-bottom: 30px; box-shadow: 0 2px 4px rgba(0,0,0,0.05);">
+            <h2 style="margin-top: 0; color: #2c3e50; border-bottom: 1px solid #ddd; padding-bottom: 10px;">📊 Attack Summary</h2>
+            <table style="width: 100%; border: none; margin-top: 15px; color: #333;">
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>Total Sessions Processed:</strong></td>
+                    <td style="border: none; padding: 5px;">33</td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>Brute Force Attackers:</strong></td>
+                    <td style="border: none; padding: 5px;">4</td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>ML Isolated Anomalies:</strong></td>
+                    <td style="border: none; padding: 5px;">2</td>
+                </tr>
+                <tr>
+                    <td style="border: none; padding: 5px;"><strong>Potential Stealth Incidents:</strong></td>
+                    <td style="border: none; padding: 5px;">22</td>
+                </tr>
+            </table>
+        </div>
+    
+            <p><strong>Total Sessions Analyzed:</strong> 33</p>
+            
+            <h2>🚨 Top Brute Force IPs</h2>
+            <p>The following IPs exceeded the traditional login attempt threshold:</p>
+            <pre>src_ip
+140.150.150.126    28
+151.94.225.150     50
+166.169.227.122    37
+249.92.8.183       14</pre>
+
+            <h2>🧠 Machine Learning Anomalies (Isolation Forest)</h2>
+            <p>The ML model detected the following statistically anomalous sessions:</p>
+            <table>
+                <tr><th>Session ID</th><th>Source IP</th><th>Login Attempts</th><th>Commands Run</th><th>Duration (s)</th></tr>
+                <tr><td>s26</td><td class='anomaly'>151.94.225.150</td><td>50</td><td>0</td><td>99.94958989964685</td></tr><tr><td>s31</td><td class='anomaly'>231.183.10.24</td><td>1</td><td>53</td><td>3353.4739372138356</td></tr>
+            </table>
+
+            <h2>🌍 Geolocation Mapping</h2>
+            <table>
+                <tr><th>IP Address</th><th>City</th><th>Country</th><th>Coordinates</th></tr>
+                <tr><td>249.92.8.183</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>21.88.105.86</td><td>Whitehall</td><td>United States</td><td>(39.9747, -82.8947)</td></tr><tr><td>105.209.244.69</td><td>Randburg</td><td>South Africa</td><td>(-26.149, 27.9301)</td></tr><tr><td>151.94.225.150</td><td>Brescia</td><td>Italy</td><td>(45.5252, 10.2157)</td></tr><tr><td>166.169.227.122</td><td>Burlington</td><td>United States</td><td>(36.0344, -79.482)</td></tr><tr><td>140.150.150.126</td><td>New York</td><td>United States</td><td>(40.7126, -74.0066)</td></tr><tr><td>241.204.101.196</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>110.77.124.220</td><td>Beijing</td><td>China</td><td>(39.9042, 116.407)</td></tr><tr><td>231.183.10.24</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>225.124.244.158</td><td>Unknown</td><td>Unknown</td><td>(0.0, 0.0)</td></tr><tr><td>99.46.250.61</td><td>Painesville</td><td>United States</td><td>(41.7245, -81.2457)</td></tr>
+            </table>
+            
+            <h2>📊 Threat Visualizations</h2>
+            <div class="img-container">
+                <img src="attack_report_20260415_215402.png" alt="Attack Report Graphs">
+            </div>
+            
+            <div class="info-box">
+                <h3>💡 Deep Dive AI Insights</h3>
+                <ul>
+                    <li>⚠️ <strong>Brute Force Warning:</strong> IP 140.150.150.126 aggressively attacked the server with 28 failed login attempts.</li><li>🚨 <strong>Anomaly Detected:</strong> Session s26 from IP 151.94.225.150 was flagged due to unusual behavioral patterns.</li><li>🚨 <strong>Anomaly Detected:</strong> Session s31 from IP 231.183.10.24 was flagged due to long duration (3353.5s) and excessive commands (53).</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s1 (IP 249.92.8.183) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s2 (IP 249.92.8.183) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>🕵️ <strong>Potential Stealth Activity:</strong> Session s3 (IP 249.92.8.183) ran very few commands (2) and evaded ML detection. This matches stealth drop-and-execute profiles.</li><li>... and 19 more similar localized stealth-like sessions detected.</li>
+                </ul>
+                <hr style="border: 0; border-top: 1px solid #b2dfee; margin: 20px 0;">
+                <h4>How the Machine Learning Works</h4>
+                <p>This project uses an <strong>Isolation Forest</strong> algorithm. Rather than relying on hardcoded rules (which bots can easily bypass), it maps out all incoming session behaviors (login attempts, commands run, duration) and learns what "normal noise" looks like. It then isolates the sessions that are acting highly abnormal or statistically rare, successfully preventing zero-day attacks and "low-and-slow" tailored botnets!</p>
+            </div>
+        </div>
+    </body>
+    </html>
+    

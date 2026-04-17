@@ -1,0 +1,77 @@
+# AI Honeypot Threat Intelligence - Detailed Report
+
+## Executive Summary
+This report breaks down the execution trace of the Honeypot AI system's trial run and provides an in-depth explanation of the Machine Learning pipeline used to assess threats on your network.
+
+## Trial Run Logs Explained
+
+Below is the step-by-step breakdown of your terminal output and what the project is doing under the hood:
+
+```text
+INFO - Starting AI Honeypot Threat Intelligence...
+INFO - Generating mock data since no log file was found...
+INFO - Parsed 3 sessions from logs.
+```
+> [!NOTE]  
+> **Data Ingestion:** Finding no real logs in `cowrie.json`, the system automatically created 3 mock SSH sessions (representing IP addresses `1.1.1.1`, `2.2.2.2`, and `3.3.3.3`) so it could validate the pipeline's logic.
+
+```text
+INFO - Identified 1 potential brute-force IPs.
+INFO - Top Brute Force IPs:
+src_ip
+2.2.2.2    15
+```
+> [!NOTE]  
+> **Rule-Based Filtering:** The `analyzer.py` module groups raw logs by source IP. It counted that `2.2.2.2` made 15 login attempts. Since this exceeds the standard threshold (10 attempts), it correctly flagged the IP as a traditional brute force attacker.
+
+```text
+INFO - Detected 1 anomalous sessions.
+INFO - Anomalies found:
+  session_id   src_ip  login_attempts  commands_run  duration
+1         s2  2.2.2.2              15             0      45.0
+```
+> [!IMPORTANT]  
+> **Machine Learning Evaluation:** The `ml_model.py` engine takes over, moving past basic rules. It successfully flagged the session via statistical anomalies instead of hardcoded limits.
+
+```text
+INFO - Running Geolocation on Unique IPs...
+INFO - Geolocation complete. Mapped 3 IPs.
+INFO -  - 1.1.1.1: South Brisbane, Australia (-27.4766, 153.0166)
+INFO -  - 2.2.2.2: Washington, United States (38.9072, -77.0369)
+INFO -  - 3.3.3.3: Ashburn, United States (39.0469, -77.4903)
+INFO - Generating reports...
+INFO - Report saved to E:\6th_SEM\honeypot_project\data\attack_report.png
+```
+> [!NOTE]  
+> **Geospatial Mapping & Visualization:** The source IPs are queried against the `ip-api.com` database, translating digits into real-world geographic origins. Finally, `pandas` and `seaborn` process the data array to spit out the `attack_report.png` visual graphs.
+
+---
+
+## The Machine Learning Pipeline
+
+### 1. What ML Model is Being Used?
+This project utilizes an **Isolation Forest**, which is an unsupervised Machine Learning algorithm imported natively via the `Scikit-learn` library. 
+
+### 2. How Does Isolation Forest Work?
+Many traditional threat detection algorithms use **supervised learning**—meaning you have to feed the algorithm thousands of examples of "bad" traffic and "good" traffic. In cybersecurity, this is difficult because attacker behavior changes every day (e.g. zero-days). 
+
+**Isolation Forest** does the reverse! It doesn't look for known signatures. Instead:
+- It maps out all the incoming session behaviors you show it.
+- It determines what the general "normal noise" looks like.
+- It isolates the endpoints that are acting highly abnormal or statistically rare.
+Because "attacks" are fundamentally abnormal behavior by definition, isolating statistical outliers proves incredibly successful at halting zero-day and uncataloged threats. 
+
+### 3. How Does it Help Your Threat Intelligence Project?
+
+- **Behavioral Profiling:** The model examines 5 dimensions for every single session:
+  - `login_attempts`
+  - `commands_run`
+  - `duration`
+  - `unique_users` (How many distinct usernames did they try hacking?)
+  - `unique_passwords`
+  
+- **Catching Silent Threats:** Say a smart hacker gains access on their very first try using a leaked password. Once inside, they execute 50 stealthy reconnaissance commands (`ls`, `whoami`, `cat /etc/passwd`). 
+  - A traditional rule-based system sees `1 login attempt` and decides the session is **Safe**. 
+  - But the **Isolation Forest ML** notices the 50 commands and the excessive session duration, immediately flagging it as a dangerous anomaly!
+
+- **Thwarting "Low and Slow" Bots:** Intelligently crafted botnets are programmed to execute only 9 login attempts to circumvent typical `ban IPs > 10 attempts` rules. Because the Isolation Forest doesn't use static limit numbers, it compares the bot's behavior against the global average and recognizes the robotic pattern—flagging it regardless of the fact that it stayed under the limit.
